@@ -1,0 +1,8 @@
+beautifulsoup4
+markdownify
+chromadb
+sentence-transformers
+streamlit
+google-generativeai
+python-dotenv
+tiktoken

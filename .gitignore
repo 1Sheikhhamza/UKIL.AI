@@ -1,0 +1,6 @@
+.env
+chroma_db/
+download/
+__pycache__/
+*.pyc
+.DS_Store
